@@ -8,8 +8,7 @@ To-do:
   - [x] Log each time a packet is captured
   - [x] Log the packet's summary 
   - [x] Capture x amounts of packets in a specific time
-- [ ] Phase 2 tbd:
-  -
+- [ ] Phase 2 tbd: 
 
 
 
