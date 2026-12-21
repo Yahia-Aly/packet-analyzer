@@ -1,12 +1,18 @@
 from scapy.all import *
 
+#Master library of functions I could need to use
+
 #Use Npcap
 conf.use_pcap = True
 
-# Get Interfaces
-print("Interface list: ") 
-show_interfaces()
+# Get Interfaces: 
+# show_interfaces()
 
 #MAC address of the next hop
-print("Next hop MAC address: \n" + scapy.layers.l2.getmacbyip("10.0.0.1"))
+# print("Next hop MAC address: \n" + scapy.layers.l2.getmacbyip("10.0.0.1"))
 
+#Capture X amounts of packets or until time runs  out
+# print(scapy.sendrecv.sniff(count=1000,timeout=5))
+
+#Log every time a packet is captured
+scapy.sendrecv.sniff(timeout=2,prn=lambda pckt: print("Packet captured: " + pckt.summary()))
