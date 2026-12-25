@@ -15,4 +15,17 @@ conf.use_pcap = True
 # print(scapy.sendrecv.sniff(count=1000,timeout=5))
 
 #Log every time a packet is captured
-scapy.sendrecv.sniff(timeout=2,prn=lambda pckt: print("Packet captured: " + pckt.summary()))
+#scapy.sendrecv.sniff(timeout=2,prn=lambda pckt: print("Packet captured: " + pckt.summary()))
+
+def extractInfoFromPacket(pckt, protocol):
+    match protocol:
+        case "Ether":
+            return pckt.show(lvl = "Ethernet") if pckt.haslayer(protocol) == 1 else False
+        case "IP":
+            return "TBD"
+        case _:
+            return "Unknown"
+
+#Capture MAC Address Source and Destination
+scapy.sendrecv.sniff(timeout=2,prn=lambda pckt: print("Packet captured: " + str(extractInfoFromPacket(pckt,"Ether"))))
+
