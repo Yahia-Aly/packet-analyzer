@@ -20,12 +20,19 @@ conf.use_pcap = True
 def extractInfoFromPacket(pckt, protocol):
     match protocol:
         case "Ether":
-            return pckt.show(lvl = "Ethernet") if pckt.haslayer(protocol) == 1 else False
+            srcMac = None
+            destMac = None
+            if pckt.haslayer(protocol) == 1:
+                srcMac = pckt.getlayer(protocol).src
+                destMac = pckt.getlayer(protocol).dst
+                return srcMac, destMac
+            else: 
+                return "Error processing Ethernet packet"
         case "IP":
             return "TBD"
         case _:
             return "Unknown"
 
 #Capture MAC Address Source and Destination
-scapy.sendrecv.sniff(timeout=2,prn=lambda pckt: print("Packet captured: " + str(extractInfoFromPacket(pckt,"Ether"))))
+scapy.sendrecv.sniff(timeout=1,prn=lambda pckt: print("Packet captured: " + str(extractInfoFromPacket(pckt,"Ether"))))
 
