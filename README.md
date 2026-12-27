@@ -1,7 +1,7 @@
 # packet-analyzer wip
 A command-line tool to capture and analyze traffic packets using Python, Scapy, and npcap for Windows.
 To-do:
-- [ ] Phase 1 Basic packet capture:
+- [x] Phase 1 Basic packet capture:
   - [x] List out the network interfaces
   - [x] MAC Addres next hop
   - [x] Capture x amounts of packets in a specific time 
@@ -9,10 +9,10 @@ To-do:
   - [x] Log the packet's summary 
   - [x] Capture x amounts of packets in a specific time
 - [ ] Phase 2 Layer 2 (MAC) Address Capture & Analysis: 
-  - [ ] Extract source MAC address
-  - [ ] Extract destination MAC address
-  - [ ] Error handling for packets without ethernet layer
-  - [ ] Extract ethertype and frame length
+  - [x] Extract source MAC address
+  - [x] Extract destination MAC address
+  - [x] Error handling for packets without ethernet layer
+  - [x] Extract ethertype and frame length
   - [ ] Identify unicast, multicast, and broadcast traffic
   - [ ] Identify IPv4, ARP, IPv6, and VLAN
 - [ ] Phase 3 Layer 3 (IP) Address Capture & Analysis:

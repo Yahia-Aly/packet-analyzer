@@ -20,12 +20,12 @@ conf.use_pcap = True
 def extractInfoFromPacket(pckt, protocol):
     match protocol:
         case "Ether":
-            srcMac = None
-            destMac = None
             if pckt.haslayer(protocol) == 1:
                 srcMac = pckt.getlayer(protocol).src
                 destMac = pckt.getlayer(protocol).dst
-                return srcMac, destMac
+                etherType = pckt.getlayer(protocol).type
+                frameLength = len(pckt)
+                return srcMac, destMac, etherType, frameLength
             else: 
                 return "Error processing Ethernet packet"
         case "IP":
