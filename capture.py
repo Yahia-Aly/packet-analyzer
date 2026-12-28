@@ -17,15 +17,25 @@ conf.use_pcap = True
 #Log every time a packet is captured
 #scapy.sendrecv.sniff(timeout=2,prn=lambda pckt: print("Packet captured: " + pckt.summary()))
 
+def determineTrafficType(destMac):
+    if destMac == "ff:ff:ff:ff:ff:ff":
+        return "Broadcast"
+    else: 
+        octets = destMac.split(":")
+        first_byte = int(octets[0], 16)
+        last_bit = first_byte & 1
+        return "Multicast" if last_bit else "Unicast"
+
 def extractInfoFromPacket(pckt, protocol):
     match protocol:
         case "Ether":
             if pckt.haslayer(protocol) == 1:
-                srcMac = pckt.getlayer(protocol).src
-                destMac = pckt.getlayer(protocol).dst
+                srcMac = pckt.getlayer(protocol).src.lower()
+                destMac = pckt.getlayer(protocol).dst.lower()
                 etherType = pckt.getlayer(protocol).type
                 frameLength = len(pckt)
-                return srcMac, destMac, etherType, frameLength
+                trafficType = determineTrafficType(destMac)
+                return srcMac, destMac, etherType, frameLength, trafficType
             else: 
                 return "Error processing Ethernet packet"
         case "IP":

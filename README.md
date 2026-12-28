@@ -13,7 +13,7 @@ To-do:
   - [x] Extract destination MAC address
   - [x] Error handling for packets without ethernet layer
   - [x] Extract ethertype and frame length
-  - [ ] Identify unicast, multicast, and broadcast traffic
+  - [x] Identify unicast, multicast, and broadcast traffic
   - [ ] Identify IPv4, ARP, IPv6, and VLAN
 - [ ] Phase 3 Layer 3 (IP) Address Capture & Analysis:
 - [ ] Phase 4 Layer 3 (Transport) Protocols/Ports Capture & Analysis: 
