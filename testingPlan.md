@@ -1,0 +1,32 @@
+- [ ] Phase 1 Test Plan:
+  - [ ] Network Interfaces Capture:
+    - [x] Wifi connected
+    - [ ] Wifi disconnected
+    - [x] Multiple adapters enabled
+    - [ ] Adapter disabled
+    - [ ] No adapters enabled
+    - [ ] VPN connected
+    - [ ] VPN disconnected
+  - [ ] Next-hop MAC address resolution:
+    - [ ] tbd
+  - [ ] Packet capture:
+    - [ ] Capture x amount of packets
+    - [ ] Capture for x amount of seconds
+    - [ ] Capture x amount of packets in or before x amount of seconds
+    - [ ] Capture while browsing websites
+    - [ ] Capture while downloading file
+    - [ ] Capture while running ping
+    - [ ] Capture exactly one packet
+    - [ ] Capture 0 packets
+    - [ ] Capture nagative packets
+    - [ ] Capture in 0 seconds
+    - [ ] Capture negative time
+    - [ ] Capture when wifi disconnects
+    - [ ] Stop program intentionally
+  - [ ] Different traffic types:
+    - [ ] Run nslookup
+    - [ ] Access local network device
+    - [ ] Trigger ARP
+    - [ ] Run nslookup
+    - [ ] Run multiple activity combinations
+    

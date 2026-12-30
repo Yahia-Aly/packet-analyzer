@@ -6,7 +6,7 @@ from scapy.all import *
 conf.use_pcap = True
 
 # Get Interfaces: 
-# show_interfaces()
+show_interfaces()
 
 #MAC address of the next hop
 # print("Next hop MAC address: \n" + scapy.layers.l2.getmacbyip("10.0.0.1"))
@@ -52,5 +52,5 @@ def extractInfoFromPacket(pckt, protocol):
             return "Unknown"
 
 #Capture MAC Address Source and Destination
-scapy.sendrecv.sniff(timeout=2,prn=lambda pckt: print("Packet captured: " + str(extractInfoFromPacket(pckt,"Ether"))))
+#scapy.sendrecv.sniff(timeout=2,prn=lambda pckt: print("Packet captured: " + str(extractInfoFromPacket(pckt,"Ether"))))
 
