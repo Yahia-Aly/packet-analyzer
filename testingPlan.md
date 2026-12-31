@@ -29,4 +29,23 @@
     - [ ] Trigger ARP
     - [ ] Run nslookup
     - [ ] Run multiple activity combinations
+- [ ] Phase 2 Test Plan:
+  - [ ] Extract source MAC address:
+    - [ ] Capture a packet from the laptop
+    - [ ] Capture a packet from another device
+    - [ ] Capture multiple packets from the same device
+    - [ ] Capture packets from different devices
+    - [ ] Packet has no ethernet layer
+    - [ ] Malformed ethernet layer packet
+    - [ ] All-zero MAC address
+  - [ ] Extract destination MAC address:
+    - [ ] Capture an outgoing packet
+    - [ ] Capture an incoming packet
+    - [ ] Capture an ARP request
+    - [ ] Capture multiple packets
+    - [ ] Packet has no ethernet layer
+    - [ ] All-zero destination MAC address
+    - [ ] Broadcast destination MAC address
+    - [ ] Multicast destination MAC address
+    
     
