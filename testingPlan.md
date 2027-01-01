@@ -56,6 +56,23 @@
     - [ ] Capture multiple packets
     - [ ] Capture a packet with minimum-size ethernet frame
     - [ ] Capture a packet with unknown EtherType
+  - [ ] Identify traffic type:
+    - [ ] Regular unicast packet
+    - [ ] Regular unicast packet
+    - [ ] Regular multicast packet
+    - [ ] IPv6 unicast packet
+    - [ ] Regular broadcast packet
+    - [ ] locally administered address packet
+    - [ ] All-zero MAC packet
+  - [ ] Identify protocol using Ethertype:
+    - [ ] IPv4 traffic
+    - [ ] IPv6 traffic
+    - [ ] ARP traffic
+    - [ ] VLAN-tagged traffic
+    - [ ] Unknown protocol
+    - [ ] EtherType value of 0x0000
+    - [ ] VLAN with IPv4 EtherType
+    - [ ] VLAN with IPv6 EtherType
 
 
 
