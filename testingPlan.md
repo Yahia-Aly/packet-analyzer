@@ -47,5 +47,16 @@
     - [ ] All-zero destination MAC address
     - [ ] Broadcast destination MAC address
     - [ ] Multicast destination MAC address
-    
+  - [ ] Extract EtherType and frame length:
+    - [ ] Capture an IPv4 packet
+    - [ ] Capture an IPv6 packet
+    - [ ] Capture an ARP packet
+    - [ ] Capture an VLAN-tagged packet
+    - [ ] Capture packets of different sizes
+    - [ ] Capture multiple packets
+    - [ ] Capture a packet with minimum-size ethernet frame
+    - [ ] Capture a packet with unknown EtherType
+
+
+
     
